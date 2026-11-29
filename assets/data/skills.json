@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 09:35 UTC",
+ "updated": "2026-11-29 22:50 UTC",
  "source": "notion",
  "skills": [
   {
@@ -1380,6 +1380,38 @@
    ]
   },
   {
+   "id": "4278f022083c81119a33c2671d4817b4",
+   "name": "Gesture Photobooth",
+   "blurb": "A photobooth you trigger with a hand gesture that prints your photo as a dithered thermal sticker, built for two album releases.",
+   "organization": "",
+   "start": "2026-07-16",
+   "end": null,
+   "link": "https://github.com/cheuklum/joketellingphotobooth/tree/09-26-26-KYIEMA-ALBUM-RELEASE",
+   "featured": false,
+   "skills": [
+    "3a08f022083c807f9553c4a36404f16c",
+    "e3d3972c0ba64a6e8c455c0c7d713549",
+    "4038f022083c81d8a94be768ea0561d1",
+    "4038f022083c814ea232fdf49f25d945",
+    "4038f022083c81ba9768f25892925d70",
+    "0cff834551e0493d9aadc289902c7d9c"
+   ],
+   "interests": [
+    "4258f022083c81299acbe58376ce08e6",
+    "4258f022083c8187b86ef2d3e4cf1efe"
+   ],
+   "cover": "assets/img/projects/gesture-photobooth/adad3f7fd3e4-sm.webp",
+   "videos": 6,
+   "page": "projects/gesture-photobooth.html",
+   "photos": 13,
+   "docs": [
+    {
+     "src": "assets/docs/projects/gesture-photobooth/a34c01606b30.pdf",
+     "title": "Photobooth summary: the experience, example prints and logistics"
+    }
+   ]
+  },
+  {
    "id": "4038f022083c81b39315fff75b935ede",
    "name": "LED “LED” LAMP",
    "blurb": "A lamp shaped like a giant LED, in white or multicolor.",
@@ -1403,6 +1435,42 @@
    "videos": 3,
    "page": "projects/led-led-lamp.html",
    "photos": 14,
+   "docs": []
+  },
+  {
+   "id": "4278f022083c81489df7fbe8e5e6d2f8",
+   "name": "Modeling & Media",
+   "blurb": "Professional modeling and on-set media production.",
+   "organization": "",
+   "start": "2024-06-01",
+   "end": null,
+   "link": null,
+   "featured": false,
+   "skills": [],
+   "interests": [],
+   "cover": "assets/img/projects/modeling-media/4bf5376e7ae8-sm.webp",
+   "videos": 1,
+   "page": "projects/modeling-media.html",
+   "photos": 9,
+   "docs": []
+  },
+  {
+   "id": "4278f022083c814eb799f4955c54d251",
+   "name": "Music",
+   "blurb": "Songs I write and release: my debut EP, FOMO, and the single Sound of You.",
+   "organization": "",
+   "start": "2021-02-20",
+   "end": null,
+   "link": "https://open.spotify.com/album/161dntIk2u3REKjJ7Ab2so",
+   "featured": false,
+   "skills": [],
+   "interests": [
+    "4258f022083c8187b86ef2d3e4cf1efe"
+   ],
+   "cover": "assets/img/projects/music/73cb3bd7c377-sm.webp",
+   "videos": 0,
+   "page": "projects/music.html",
+   "photos": 3,
    "docs": []
   },
   {
