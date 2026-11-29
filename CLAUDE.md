@@ -19,4 +19,5 @@ and commits the result.
 - **Code changes** go on a branch and a pull request. When a CSS/JS file changes, bump its `?v=` in `index.html`
   (project pages copy their `<head>` and scripts from it).
 - Python: standard library plus Pillow (`requirements.txt`, also used by the Action). `scripts/shrink_pdf.py` alone
-  needs PyMuPDF, installed locally only.
+  needs PyMuPDF, and `scripts/prep_media.py` (videos and GIFs to MP4) needs ffmpeg (`pip install --user
+  imageio-ffmpeg`); both are installed locally only.
