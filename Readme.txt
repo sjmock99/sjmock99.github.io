@@ -17,4 +17,5 @@ Projects (projects/*.html, the homepage grid)
     scripts/upload_to_notion.py   put photos / a PDF on a project's Notion page; set photo captions and links
     scripts/make_cover.py         wide cover from a portrait photo (no cropping)
     scripts/shrink_pdf.py         PDF under Notion's 5 MB upload limit (pip install --user pymupdf)
+    scripts/prep_media.py         videos / animated GIFs -> web MP4 under 5 MB (pip install --user imageio-ffmpeg)
     scripts/export_site_images.py download every image from a website, full size

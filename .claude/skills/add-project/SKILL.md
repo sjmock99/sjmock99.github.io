@@ -73,7 +73,7 @@ changing it, because they often edit it in between.
 | Photo in the text of 🌐 Public | Full width, uncropped, caption underneath. Use for labelled/annotated images and wide screenshots |
 | YouTube / Vimeo embed | In the text: a player. In 📷 Photos: its thumbnail; plays in the lightbox |
 | Instagram post / reel embed | Its preview image with an Instagram icon, opening the post. Instagram won't let videos play on other sites; put videos on YouTube for real playback |
-| Uploaded video file (≤ 20 MB) | Copied in; plays on the page; loops silently in the grid |
+| Uploaded video file (≤ 20 MB), or an animated GIF | Copied in; plays on the page; loops silently in the grid. `upload_to_notion.py photos` converts both to MP4 first (see below) |
 | PDF (or a .pdf file block) | Where it sits: title bar with Open / Download over a viewer (bar only on phones); a "Documentation" button in the header; ≤ 15 MB |
 | Google Sheet link (embed / bookmark), shared "anyone with the link can view" | A live, view-only viewer like the PDF one, with Open and Make a copy. Consecutive links to the same sheet become one viewer with a tab each; the link's `#gid=` picks the tab, a caption "Title: Tab" names both. Wide spreadsheet screenshots in the 📷 Photos grid show whole instead of cropped |
 
@@ -94,13 +94,21 @@ Notion on this plan refuses uploads over **5 MB**.
 
 ```bash
 python3 scripts/upload_to_notion.py photos <page> cover.jpg a.png "b.jpg=Caption"   # shrinks big photos itself
+python3 scripts/upload_to_notion.py photos <page> IMG_1234.MOV "clip.gif=Caption"  # videos / animated GIFs -> MP4
 python3 scripts/upload_to_notion.py pdf <page> deck.pdf --caption "Slides: …"        # after the Documentation heading
 python3 scripts/upload_to_notion.py caption <page> Frame_46 "Meet the team" --link https://www.instagram.com/p/…/
 python3 scripts/shrink_pdf.py deck.pdf "deck web.pdf"        # a PDF over 5 MB (needs: pip install --user pymupdf)
+python3 scripts/prep_media.py IMG_1234.MOV -o out/          # just convert, to check a video before uploading
 python3 -I scripts/export_site_images.py https://site.example ~/code/<project>/photos   # every image on a site
 ```
 
 Text and properties go through the Notion connector (fetch the page first, then make small `update_content` edits).
+
+**Videos** (needs ffmpeg: `pip install --user imageio-ffmpeg`): phone videos are often HEVC, which Chrome and
+Firefox can't play, and iPhone footage is usually HDR, which looks grey and washed out unless it's tone-mapped.
+`prep_media.py` (used by the photos command) handles both: H.264 MP4, ≤ 1280 px, HDR tone-mapped, stepped down
+until it fits under 5 MB. Keep clips short (under ~30 s). A `.gif` with a single frame is a still image, not an
+animation (GIFs saved out of slides often are); ask for the original clip instead.
 
 ## 5. Preview, then publish
 

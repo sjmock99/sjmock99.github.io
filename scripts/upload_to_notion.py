@@ -3,8 +3,9 @@
 
 Uses the same Notion key as sync_notion.py ($NOTION_TOKEN, or the file ~/.notion_token). Never commit the key.
 
-    # Photos go at the end of the page's 📷 Photos toggle (the first one there is the page's cover).
-    python3 scripts/upload_to_notion.py photos <page> cover.jpg a.png "b.jpg=Caption for b"
+    # Photos go at the end of the page's 📷 Photos toggle (the first one there is the page's cover). Videos and
+    # animated GIFs can go in the same list: they're converted to MP4 first (scripts/prep_media.py, needs ffmpeg).
+    python3 scripts/upload_to_notion.py photos <page> cover.jpg a.png "b.jpg=Caption for b" IMG_4357.MOV
 
     # A PDF goes right after the "Documentation" heading in the 🌐 Public section (else at the end of the section).
     python3 scripts/upload_to_notion.py pdf <page> deck.pdf --caption "Slides: requirements, design, results"
@@ -28,6 +29,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import sync_notion as notion  # noqa: E402  (request(), the token, the 🌐 Public / 📷 Photos helpers)
+import prep_media  # noqa: E402  (videos and animated GIFs -> MP4)
 
 MAX_BYTES = 5 * 1024 * 1024
 PHOTO_PX = 2400
@@ -116,6 +118,15 @@ def cmd_photos(a):
     for spec in a.files:
         path_s, _, cap = spec.partition("=")
         path = Path(path_s)
+        if prep_media.needs_converting(path):
+            mp4 = prep_media.to_mp4(path)
+            fid = upload(mp4.read_bytes(), path.stem + ".mp4", "video/mp4")
+            append(toggle["id"], [{"type": "video", "video": {"type": "file_upload", "file_upload": {"id": fid},
+                                                              "caption": rich(cap.strip())}}])
+            print(f"added {path.name} (video, {mp4.stat().st_size // 1024} KB as {path.stem}.mp4)")
+            continue
+        if path.suffix.lower() == ".gif":
+            print(f"note: {path.name} has a single frame, so it's a still image, not an animation")
         data, name, ctype = shrink_photo(path)
         fid = upload(data, name, ctype)
         append(toggle["id"], [{"type": "image", "image": {"type": "file_upload", "file_upload": {"id": fid},
@@ -159,7 +170,7 @@ def cmd_caption(a):
 def main():
     p = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     sub = p.add_subparsers(dest="cmd", required=True)
-    s = sub.add_parser("photos", help="add photos to the 📷 Photos toggle")
+    s = sub.add_parser("photos", help="add photos and videos to the 📷 Photos toggle")
     s.add_argument("page"); s.add_argument("files", nargs="+", help='file, or "file=Caption"')
     s.set_defaults(fn=cmd_photos)
     s = sub.add_parser("pdf", help="add a PDF under Documentation")
