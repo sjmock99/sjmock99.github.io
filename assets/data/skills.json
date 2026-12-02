@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 22:50 UTC",
+ "updated": "2026-12-02 09:13 UTC",
  "source": "notion",
  "skills": [
   {
@@ -25,30 +25,6 @@
    "rating": 3.5,
    "target": null,
    "blurb": "Planning work in short iterations, tracking progress and shipping on schedule."
-  },
-  {
-   "id": "34a8f022083c801eadf6ed7f6411c2df",
-   "name": "Ansible",
-   "parent": "4038f022083c8194bfe6c41e49d56dfa",
-   "rating": 1,
-   "target": null,
-   "blurb": "Automation tool for configuring machines and deploying software over SSH with repeatable playbooks."
-  },
-  {
-   "id": "40b8f022083c818f8f42c926d0eb2b1b",
-   "name": "Arduino",
-   "parent": "dbf4d32d91e94753b6283dd6db02ab2b",
-   "rating": 3,
-   "target": null,
-   "blurb": "Beginner-friendly microcontroller boards and IDE for quick hardware prototypes."
-  },
-  {
-   "id": "3af8f022083c80a283d1dc37e66276fe",
-   "name": "Autodesk",
-   "parent": "4038f022083c818085cbd9ee93062872",
-   "rating": 1,
-   "target": null,
-   "blurb": "Autodesk's design tools (Fusion 360, Inventor, AutoCAD) for modeling and drafting."
   },
   {
    "id": "4038f022083c81ab933cca6199f6cb33",
@@ -91,14 +67,6 @@
    "blurb": "The low-level language behind most firmware: pointers, memory and talking to hardware registers."
   },
   {
-   "id": "21299b93bc724631a2263b552fc6a22c",
-   "name": "C++",
-   "parent": "4038f022083c81d6af80c9736fcf25ac",
-   "rating": 3,
-   "target": null,
-   "blurb": "Fast, low-level language used for robotics, embedded systems and performance-critical code."
-  },
-  {
    "id": "4038f022083c8126a288e714033ab8f2",
    "name": "Cabinet Design",
    "parent": "4038f022083c8166a9b2fcd4495d12d2",
@@ -131,14 +99,6 @@
    "blurb": "Setting up cameras used for computer vision."
   },
   {
-   "id": "2b98f022083c8008be27ede7a42be0fb",
-   "name": "CAN Communication",
-   "parent": "4038f022083c81fcb497e468bd286f47",
-   "rating": 3.5,
-   "target": null,
-   "blurb": "Robust two-wire bus used in vehicles and robots for devices to share messages."
-  },
-  {
    "id": "2ba8f022083c80568714dce327b6773b",
    "name": "Capcut",
    "parent": "4038f022083c814ea232fdf49f25d945",
@@ -161,14 +121,6 @@
    "rating": 3,
    "target": null,
    "blurb": "Designing, building and debugging electronic circuits, from breadboard to PCB."
-  },
-  {
-   "id": "b30c71b9be8e4be08e5b80f4b73c7705",
-   "name": "CMake",
-   "parent": "4038f022083c8194bfe6c41e49d56dfa",
-   "rating": 2,
-   "target": null,
-   "blurb": "Build system generator that configures and compiles C/C++ projects across platforms."
   },
   {
    "id": "4038f022083c81fcb497e468bd286f47",
@@ -291,14 +243,6 @@
    "blurb": "How forces and torques make bodies move: accelerations, inertia and loads."
   },
   {
-   "id": "40b8f022083c81abb0d7f06e67af6607",
-   "name": "Dynamixel",
-   "parent": "40b8f022083c8102b44fe781f54d82ec",
-   "rating": 3.5,
-   "target": null,
-   "blurb": "Robotis smart servos with position, speed and torque control over a serial bus."
-  },
-  {
    "id": "4038f022083c8166a9b2fcd4495d12d2",
    "name": "Electrical",
    "parent": null,
@@ -315,14 +259,6 @@
    "blurb": "Choosing and using relays, transistors, resistors, capacitors and power supplies."
   },
   {
-   "id": "40b8f022083c8121b32cd847eae581f4",
-   "name": "Encoders",
-   "parent": "1d552ffc3982412f8bc04215fc397393",
-   "rating": 3,
-   "target": null,
-   "blurb": "Position and speed feedback from motors and joints, absolute or incremental."
-  },
-  {
    "id": "4038f022083c813ea390f5644e450c32",
    "name": "Engineering Drawings",
    "parent": "4038f022083c81189869f42fa0a06ba6",
@@ -337,14 +273,6 @@
    "rating": 3,
    "target": null,
    "blurb": "SolidWorks PDM: vaulting, revisioning and releasing CAD files across a team."
-  },
-  {
-   "id": "40b8f022083c817ea78fc6287b43196a",
-   "name": "ESP32",
-   "parent": "dbf4d32d91e94753b6283dd6db02ab2b",
-   "rating": 3.5,
-   "target": null,
-   "blurb": "Wi-Fi and Bluetooth microcontroller for connected, real-time hardware projects."
   },
   {
    "id": "3918f022083c80e7b949f46a1cd0f541",
@@ -379,22 +307,6 @@
    "blurb": "Finite element analysis: simulating stress, deflection and heat in parts before building them."
   },
   {
-   "id": "2948f022083c80329423daeac748615c",
-   "name": "Flask",
-   "parent": "2568f022083c80279651d840430f61be",
-   "rating": 1.5,
-   "target": null,
-   "blurb": "Lightweight Python web framework for building small web apps and APIs."
-  },
-  {
-   "id": "40b8f022083c81f6b4d3cadb7250223d",
-   "name": "Force Torque Sensors",
-   "parent": "1d552ffc3982412f8bc04215fc397393",
-   "rating": 3,
-   "target": null,
-   "blurb": "Multi-axis sensors measuring the forces and torques a robot applies or feels."
-  },
-  {
    "id": "1688f022083c80b69517ee999072f11a",
    "name": "Foxglove Studios",
    "parent": "5dcc4f8a8cf04917a44825b779c4cedf",
@@ -411,28 +323,12 @@
    "blurb": "Open-source robot simulator for testing robots and sensors in virtual worlds, often with ROS."
   },
   {
-   "id": "8287e7d64ca04e7287d461bc635da4fa",
-   "name": "GD&T",
-   "parent": "4038f022083c813ea390f5644e450c32",
-   "rating": 2,
-   "target": null,
-   "blurb": "Geometric dimensioning and tolerancing: precise language for how much a part may vary."
-  },
-  {
    "id": "0cff834551e0493d9aadc289902c7d9c",
    "name": "Git",
    "parent": "4038f022083c8194bfe6c41e49d56dfa",
    "rating": 3,
    "target": null,
    "blurb": "Version control for tracking changes, branching and collaborating on code."
-  },
-  {
-   "id": "40b8f022083c810a819ffa3386e19ca7",
-   "name": "Hall Effect Sensors (3DOF)",
-   "parent": "1d552ffc3982412f8bc04215fc397393",
-   "rating": 2.5,
-   "target": null,
-   "blurb": "Magnetic field sensors measuring position or orientation along three axes."
   },
   {
    "id": "4038f022083c815781aeffd54bbafc59",
@@ -457,46 +353,6 @@
    "rating": 3.5,
    "target": null,
    "blurb": "Hardware-in-the-loop testing: running real software against real hardware, with the rest of the system simulated."
-  },
-  {
-   "id": "40b8f022083c8157acf8db6a25bcddbd",
-   "name": "Humidity / Temperature Sensors",
-   "parent": "1d552ffc3982412f8bc04215fc397393",
-   "rating": 3,
-   "target": null,
-   "blurb": "Digital environmental sensors reporting temperature and relative humidity."
-  },
-  {
-   "id": "40b8f022083c81d0907afcd081a45fa7",
-   "name": "I2C",
-   "parent": "772257571a524cb99a05eb7abb0e0a39",
-   "rating": 3.5,
-   "target": null,
-   "blurb": "Two-wire bus for connecting many sensors and chips to one controller by address."
-  },
-  {
-   "id": "40b8f022083c814cb97fc4edac960ea2",
-   "name": "IMU",
-   "parent": "1d552ffc3982412f8bc04215fc397393",
-   "rating": 3,
-   "target": null,
-   "blurb": "Accelerometer and gyroscope units for measuring orientation and motion."
-  },
-  {
-   "id": "37b8f022083c80debd7ae981d8c5ce76",
-   "name": "Industrial Wiring Diagrams",
-   "parent": "4038f022083c8126a288e714033ab8f2",
-   "rating": 2,
-   "target": null,
-   "blurb": "Schematics and ladder-style drawings that document how industrial panels are wired."
-  },
-  {
-   "id": "40b8f022083c8140a091e26de72a7e38",
-   "name": "Infrared Sensors",
-   "parent": "1d552ffc3982412f8bc04215fc397393",
-   "rating": 2.5,
-   "target": null,
-   "blurb": "IR emitters and receivers for proximity, line and obstacle detection."
   },
   {
    "id": "4038f022083c81ba9768f25892925d70",
@@ -545,14 +401,6 @@
    "rating": 3,
    "target": null,
    "blurb": "Cutting and engraving flat parts from acrylic, wood and sheet stock."
-  },
-  {
-   "id": "40b8f022083c81debfadee50400d063e",
-   "name": "Laser Displacement Sensors",
-   "parent": "1d552ffc3982412f8bc04215fc397393",
-   "rating": 3,
-   "target": null,
-   "blurb": "Non-contact laser sensors measuring distance and displacement to the micron."
   },
   {
    "id": "40b8f022083c8199ad6dce3f75da0bc9",
@@ -643,28 +491,12 @@
    "blurb": "Designing, analyzing and building physical things: parts, mechanisms and machines."
   },
   {
-   "id": "74117136db1a419591201a04faefab03",
-   "name": "Mechanisms",
-   "parent": "4038f022083c81189869f42fa0a06ba6",
-   "rating": 3,
-   "target": null,
-   "blurb": "Linkages, cams, gears and other arrangements that turn one motion into another."
-  },
-  {
    "id": "40b8f022083c81548ec3c1a101c1ea96",
    "name": "micro-ROS",
    "parent": "5dcc4f8a8cf04917a44825b779c4cedf",
    "rating": 3,
    "target": null,
    "blurb": "ROS 2 on microcontrollers, so embedded boards join the robot's topics and services."
-  },
-  {
-   "id": "dbf4d32d91e94753b6283dd6db02ab2b",
-   "name": "Microcontrollers / Embedded Systems",
-   "parent": "4038f022083c8166a9b2fcd4495d12d2",
-   "rating": 3.5,
-   "target": null,
-   "blurb": "Small computers inside devices that read sensors and drive hardware in real time."
   },
   {
    "id": "40b8f022083c819fb52ac3fedf5b5f10",
@@ -683,36 +515,12 @@
    "blurb": "Tracking bodies, hands and objects in 3D with cameras and sensors."
   },
   {
-   "id": "63a707011be245f4bc0ce1c4c0968c0c",
-   "name": "Motors",
-   "parent": "4038f022083c8166a9b2fcd4495d12d2",
-   "rating": 3.5,
-   "target": null,
-   "blurb": "Selecting and driving DC, stepper, BLDC and servo motors for motion."
-  },
-  {
    "id": "40b8f022083c81ebabf4c60bf9df277a",
    "name": "MQTT",
    "parent": "6b4e076b347b4e31a50148c0ac98f37a",
    "rating": 3,
    "target": null,
    "blurb": "Lightweight publish/subscribe messaging for IoT devices."
-  },
-  {
-   "id": "40b8f022083c81098264fd15025a8811",
-   "name": "MSP430",
-   "parent": "dbf4d32d91e94753b6283dd6db02ab2b",
-   "rating": 2.5,
-   "target": null,
-   "blurb": "TI's ultra-low-power microcontrollers, programmed close to the hardware."
-  },
-  {
-   "id": "2fc8f022083c8004b515f1a4e3ecd6eb",
-   "name": "Multiprocessing / Multithreading",
-   "parent": "4038f022083c8191b4b1efb18f06c01e",
-   "rating": 2,
-   "target": null,
-   "blurb": "Running work in parallel across threads and processes without stepping on each other."
   },
   {
    "id": "40b8f022083c81d8b7d9fc231a850e62",
@@ -761,14 +569,6 @@
    "rating": 3.5,
    "target": null,
    "blurb": "Cloud-based CAD for modeling and collaborating on parts and assemblies in the browser."
-  },
-  {
-   "id": "1688f022083c809b8cedd86c37cc174f",
-   "name": "OpenCV",
-   "parent": "4038f022083c81d8a94be768ea0561d1",
-   "rating": 3,
-   "target": null,
-   "blurb": "Open-source computer vision library for image processing and camera-based detection."
   },
   {
    "id": "40b8f022083c81a78333e8d368500932",
@@ -827,14 +627,6 @@
    "blurb": "Choosing and designing with common plastics: properties, processes and trade-offs."
   },
   {
-   "id": "4038f022083c81a6803cec2e8b7a0a8f",
-   "name": "PlatformIO",
-   "parent": "dbf4d32d91e94753b6283dd6db02ab2b",
-   "rating": 3,
-   "target": null,
-   "blurb": "Toolchain and IDE plugin for building and flashing embedded firmware across many boards."
-  },
-  {
    "id": "2938f022083c809da0e2d19d5a48a4a2",
    "name": "Power",
    "parent": "40b8f022083c81518b5fc08e6d50f8a9",
@@ -875,30 +667,6 @@
    "blurb": "Scoping, scheduling and coordinating work so a project actually ships."
   },
   {
-   "id": "e3d3972c0ba64a6e8c455c0c7d713549",
-   "name": "Python",
-   "parent": "4038f022083c81d6af80c9736fcf25ac",
-   "rating": 4,
-   "target": null,
-   "blurb": "Versatile language for scripting, automation, data work, web backends and robotics."
-  },
-  {
-   "id": "40b8f022083c815dbc6bf1f1ee9e0265",
-   "name": "Quadrature Counters",
-   "parent": "40b8f022083c8121b32cd847eae581f4",
-   "rating": 2.5,
-   "target": null,
-   "blurb": "Decoders that count encoder A/B pulses into position and direction."
-  },
-  {
-   "id": "27a1f2b53ec04b208e076c7970b6d0e5",
-   "name": "Raspberry PI",
-   "parent": "dbf4d32d91e94753b6283dd6db02ab2b",
-   "rating": 3.5,
-   "target": null,
-   "blurb": "Small single-board Linux computer used for prototypes, robots and camera projects."
-  },
-  {
    "id": "40b8f022083c81daa1a0f783a628884b",
    "name": "Regression Testing",
    "parent": "4038f022083c8132b655ed8de12af58b",
@@ -931,14 +699,6 @@
    "blurb": "Software that turns commands into joint and motor actions on a real robot."
   },
   {
-   "id": "3fdffc9f4f1143f68b353aebeb273bb2",
-   "name": "Robotic Arms",
-   "parent": "4038f022083c8159a802f55b200deeb1",
-   "rating": 3.5,
-   "target": null,
-   "blurb": "Multi-joint manipulators: design, kinematics and control of arms that reach and grasp."
-  },
-  {
    "id": "40b8f022083c81b08df4fcb55c9f3be8",
    "name": "Root Cause Analysis",
    "parent": "4038f022083c81e6a2adc0c95aa35eda",
@@ -947,28 +707,12 @@
    "blurb": "Tracing failures back to their real cause with testing, teardown and data, then fixing it for good."
   },
   {
-   "id": "5c976dd32bc0479482f6ab0c6c738005",
-   "name": "ROS1",
-   "parent": "5dcc4f8a8cf04917a44825b779c4cedf",
-   "rating": 3,
-   "target": null,
-   "blurb": "The original Robot Operating System: nodes, topics and tools for robot software."
-  },
-  {
    "id": "5dcc4f8a8cf04917a44825b779c4cedf",
    "name": "ROS2",
    "parent": "4038f022083c8114a338c414bce9fda6",
    "rating": 3.5,
    "target": null,
    "blurb": "Modern Robot Operating System with real-time-friendly middleware for robot software."
-  },
-  {
-   "id": "3518f022083c8009ba0ceca7a45f1ae0",
-   "name": "Rotations",
-   "parent": "4038f022083c8159a802f55b200deeb1",
-   "rating": 3.5,
-   "target": null,
-   "blurb": "Representing 3D orientation with rotation matrices, Euler angles and quaternions."
   },
   {
    "id": "4038f022083c8191b4b1efb18f06c01e",
@@ -1009,38 +753,6 @@
    "rating": 3,
    "target": null,
    "blurb": "The standard text command language for controlling test and measurement instruments."
-  },
-  {
-   "id": "c84c8b0f0fd74e5f82e12c2313b29438",
-   "name": "Screws",
-   "parent": "4038f022083c816eb3f7cf99088fe3b6",
-   "rating": 3,
-   "target": null,
-   "blurb": "Choosing threaded fasteners: sizes, threads, torque and joint design."
-  },
-  {
-   "id": "1d552ffc3982412f8bc04215fc397393",
-   "name": "Sensors",
-   "parent": "4038f022083c8166a9b2fcd4495d12d2",
-   "rating": 3.5,
-   "target": null,
-   "blurb": "Measuring the world: encoders, IMUs, distance, force and other sensor types."
-  },
-  {
-   "id": "772257571a524cb99a05eb7abb0e0a39",
-   "name": "Serial Protocols",
-   "parent": "4038f022083c81fcb497e468bd286f47",
-   "rating": 4,
-   "target": null,
-   "blurb": "UART, I2C and SPI: simple wired links between chips and boards."
-  },
-  {
-   "id": "40b8f022083c8102b44fe781f54d82ec",
-   "name": "Servos",
-   "parent": "63a707011be245f4bc0ce1c4c0968c0c",
-   "rating": 3,
-   "target": null,
-   "blurb": "Position-controlled motors with built-in feedback."
   },
   {
    "id": "4038f022083c81f9a056fadef2c6641a",
@@ -1091,14 +803,6 @@
    "blurb": "Industry-standard parametric CAD for parts, assemblies and drawings."
   },
   {
-   "id": "40b8f022083c813894b8f21fa86b2594",
-   "name": "SPI",
-   "parent": "772257571a524cb99a05eb7abb0e0a39",
-   "rating": 3,
-   "target": null,
-   "blurb": "Fast four-wire bus for streaming data between a controller and chips like displays and ADCs."
-  },
-  {
    "id": "40b8f022083c81d39211fb78885df0b9",
    "name": "SSH",
    "parent": "d3501bb2ec4045a6a41da1bd32a6debe",
@@ -1123,28 +827,12 @@
    "blurb": "Drawing system behavior as states and transitions to design clear control logic."
   },
   {
-   "id": "40b8f022083c815c9f90d86cdffeaf76",
-   "name": "Steppers",
-   "parent": "63a707011be245f4bc0ce1c4c0968c0c",
-   "rating": 3,
-   "target": null,
-   "blurb": "Stepper motors and drivers for precise open-loop positioning."
-  },
-  {
    "id": "40b8f022083c8191b5d0d303bc572b15",
    "name": "Structured Text",
    "parent": "4038f022083c81ab933cca6199f6cb33",
    "rating": 1.5,
    "target": null,
    "blurb": "The IEC 61131-3 text language for programming PLCs."
-  },
-  {
-   "id": "0dc35f5a0b7c4ec7b8524a907c80ede8",
-   "name": "Support and Connection Types",
-   "parent": "4038f022083c816eb3f7cf99088fe3b6",
-   "rating": 2,
-   "target": null,
-   "blurb": "How joints and supports constrain parts, and the reaction forces they create."
   },
   {
    "id": "4038f022083c814286f6d2847d2cd706",
@@ -1171,14 +859,6 @@
    "blurb": "Engineering the whole system: requirements, architecture, integration and verification."
   },
   {
-   "id": "40b8f022083c8183a029ef3d4bd8b92e",
-   "name": "Tactile Sensors",
-   "parent": "1d552ffc3982412f8bc04215fc397393",
-   "rating": 3,
-   "target": null,
-   "blurb": "Touch and pressure sensing skins and pads that give robots a sense of contact."
-  },
-  {
    "id": "40b8f022083c81fda889cbdf00d8be1f",
    "name": "TCP/IP",
    "parent": "6b4e076b347b4e31a50148c0ac98f37a",
@@ -1195,76 +875,12 @@
    "blurb": "Explaining technical work clearly through docs, diagrams and presentations."
   },
   {
-   "id": "40b8f022083c81cb9fead63113291b42",
-   "name": "Teensy",
-   "parent": "dbf4d32d91e94753b6283dd6db02ab2b",
-   "rating": 3,
-   "target": null,
-   "blurb": "Fast, small Arduino-compatible microcontroller boards for demanding I/O."
-  },
-  {
-   "id": "80abf2a57f494da28744e9b992a02d60",
-   "name": "Thermal",
-   "parent": "4038f022083c81189869f42fa0a06ba6",
-   "rating": 2,
-   "target": null,
-   "blurb": "Heat transfer and cooling: keeping motors, electronics and parts within temperature limits."
-  },
-  {
-   "id": "40b8f022083c819fa665f55d9b3383ac",
-   "name": "Thermal Controllers",
-   "parent": "80abf2a57f494da28744e9b992a02d60",
-   "rating": 3,
-   "target": null,
-   "blurb": "Closed-loop controllers that read temperature sensors and drive heaters to a setpoint."
-  },
-  {
-   "id": "40b8f022083c8166a286c3e7d8387e52",
-   "name": "Thermocouples",
-   "parent": "1d552ffc3982412f8bc04215fc397393",
-   "rating": 3,
-   "target": null,
-   "blurb": "Junction temperature sensors that cover wide ranges, read through amplifiers or thermal controllers."
-  },
-  {
-   "id": "3a08f022083c807f9553c4a36404f16c",
-   "name": "Touch Designer",
-   "parent": "4038f022083c814ea232fdf49f25d945",
-   "rating": 1.5,
-   "target": null,
-   "blurb": "Node-based visual programming tool for real-time graphics and interactive installations."
-  },
-  {
    "id": "35d8f022083c80debe30da654b1e075e",
    "name": "TwinCAT",
    "parent": "4038f022083c81ab933cca6199f6cb33",
    "rating": 3,
    "target": null,
    "blurb": "Beckhoff's PC-based automation software for PLC programming and motion control."
-  },
-  {
-   "id": "40b8f022083c8123a0a7d92762c1e90e",
-   "name": "UART",
-   "parent": "772257571a524cb99a05eb7abb0e0a39",
-   "rating": 3,
-   "target": null,
-   "blurb": "Simple two-wire serial link, the TX/RX connection behind most debug consoles."
-  },
-  {
-   "id": "40b8f022083c816a9543f31ad136e9a1",
-   "name": "Ultrasonic Sensors",
-   "parent": "1d552ffc3982412f8bc04215fc397393",
-   "rating": 3,
-   "target": null,
-   "blurb": "Sound-pulse range finders for measuring distance to obstacles."
-  },
-  {
-   "id": "1448f022083c8044886cfc83a7120b0a",
-   "name": "USB",
-   "parent": "4038f022083c81fcb497e468bd286f47",
-   "rating": 3,
-   "target": null,
-   "blurb": "The universal serial bus: connecting, powering and communicating with devices."
   },
   {
    "id": "4038f022083c8132870fd5644618d779",
@@ -1283,14 +899,6 @@
    "blurb": "Proving a system was built right and that it's the right system."
   },
   {
-   "id": "40b8f022083c81e0a120d2805cd389f5",
-   "name": "VFDs",
-   "parent": "63a707011be245f4bc0ce1c4c0968c0c",
-   "rating": 3,
-   "target": null,
-   "blurb": "Variable frequency drives that control the speed and torque of AC motors."
-  },
-  {
    "id": "40b8f022083c813b9c1ad47f43af1c3c",
    "name": "VISA (Instrument Control)",
    "parent": "4038f022083c81c9a227f11f5dfa1029",
@@ -1305,14 +913,6 @@
    "rating": 2.5,
    "target": null,
    "blurb": "Meta Quest headsets for VR interfaces and head and hand tracking."
-  },
-  {
-   "id": "2568f022083c80279651d840430f61be",
-   "name": "WebDev",
-   "parent": "4038f022083c81d6af80c9736fcf25ac",
-   "rating": 1.5,
-   "target": null,
-   "blurb": "Building websites and web apps: HTML, CSS, JavaScript and backends."
   },
   {
    "id": "40b8f022083c81808f4afbdee0c92ed3",
@@ -1389,8 +989,6 @@
    "link": "https://github.com/cheuklum/joketellingphotobooth/tree/09-26-26-KYIEMA-ALBUM-RELEASE",
    "featured": false,
    "skills": [
-    "3a08f022083c807f9553c4a36404f16c",
-    "e3d3972c0ba64a6e8c455c0c7d713549",
     "4038f022083c81d8a94be768ea0561d1",
     "4038f022083c814ea232fdf49f25d945",
     "4038f022083c81ba9768f25892925d70",
@@ -1492,7 +1090,6 @@
     "4038f022083c81459069f73257199ab5",
     "40b8f022083c8179bba7eb33bf3b176b",
     "4048f022083c802eaf7ff836ea404986",
-    "2568f022083c80279651d840430f61be",
     "0cff834551e0493d9aadc289902c7d9c"
    ],
    "interests": [
@@ -1515,25 +1112,13 @@
    "featured": false,
    "skills": [
     "5dcc4f8a8cf04917a44825b779c4cedf",
-    "27a1f2b53ec04b208e076c7970b6d0e5",
-    "dbf4d32d91e94753b6283dd6db02ab2b",
-    "4038f022083c81a6803cec2e8b7a0a8f",
     "d3501bb2ec4045a6a41da1bd32a6debe",
-    "e3d3972c0ba64a6e8c455c0c7d713549",
-    "772257571a524cb99a05eb7abb0e0a39",
     "6b4e076b347b4e31a50148c0ac98f37a",
     "2938f022083c809da0e2d19d5a48a4a2",
     "40b8f022083c81548ec3c1a101c1ea96",
-    "1688f022083c809b8cedd86c37cc174f",
-    "40b8f022083c81cb9fead63113291b42",
-    "40b8f022083c8102b44fe781f54d82ec",
     "40b8f022083c815da7ace92459a613c6",
-    "40b8f022083c8123a0a7d92762c1e90e",
     "40b8f022083c81d39211fb78885df0b9",
-    "2fc8f022083c8004b515f1a4e3ecd6eb",
     "40b8f022083c814c8f51d84ea16aae14",
-    "21299b93bc724631a2263b552fc6a22c",
-    "40b8f022083c818f8f42c926d0eb2b1b",
     "4038f022083c814286f6d2847d2cd706",
     "4038f022083c81bead96cedad1b4a0be"
    ],
@@ -1567,36 +1152,26 @@
    "role": "Robotics Engineer",
    "location": "Los Angeles, CA",
    "skills": [
-    "21299b93bc724631a2263b552fc6a22c",
-    "b30c71b9be8e4be08e5b80f4b73c7705",
     "4038f022083c8191b4b1efb18f06c01e",
     "2c38f022083c80bc8d3cdae9a01382e6",
     "4038f022083c815781aeffd54bbafc59",
     "4038f022083c81fcb497e468bd286f47",
-    "772257571a524cb99a05eb7abb0e0a39",
     "3918f022083c80e7b949f46a1cd0f541",
-    "63a707011be245f4bc0ce1c4c0968c0c",
-    "1d552ffc3982412f8bc04215fc397393",
     "4038f022083c81ab933cca6199f6cb33",
     "35d8f022083c80debe30da654b1e075e",
-    "37b8f022083c80debd7ae981d8c5ce76",
     "4038f022083c8126a288e714033ab8f2",
     "5dcc4f8a8cf04917a44825b779c4cedf",
     "4038f022083c8131becdc98a5d43f3dd",
     "d3501bb2ec4045a6a41da1bd32a6debe",
     "4038f022083c8159a802f55b200deeb1",
-    "3fdffc9f4f1143f68b353aebeb273bb2",
     "4038f022083c818c8e0cc9d9128dba95",
-    "40b8f022083c81e0a120d2805cd389f5",
     "40b8f022083c8193a3abc61df7a55e32",
-    "3518f022083c8009ba0ceca7a45f1ae0",
     "2bd8f022083c807a86c2c9111cb157b0",
     "40b8f022083c81a78333e8d368500932",
     "40b8f022083c8104a666fef5c2ed2967",
     "4038f022083c81ba9768f25892925d70",
     "4038f022083c8132b655ed8de12af58b",
     "4038f022083c8132870fd5644618d779",
-    "e3d3972c0ba64a6e8c455c0c7d713549",
     "0cff834551e0493d9aadc289902c7d9c",
     "40b8f022083c814690ded8a2af868d58",
     "40b8f022083c819cbccdcd11def13905",
@@ -1632,14 +1207,10 @@
     "4038f022083c81fcab31efabe32a1350",
     "4038f022083c8132870fd5644618d779",
     "4038f022083c81e6a2adc0c95aa35eda",
-    "e3d3972c0ba64a6e8c455c0c7d713549",
     "2bd8f022083c807a86c2c9111cb157b0",
-    "34a8f022083c801eadf6ed7f6411c2df",
     "0cff834551e0493d9aadc289902c7d9c",
     "4038f022083c8131becdc98a5d43f3dd",
     "d3501bb2ec4045a6a41da1bd32a6debe",
-    "dbf4d32d91e94753b6283dd6db02ab2b",
-    "2b98f022083c8008be27ede7a42be0fb",
     "4038f022083c815781aeffd54bbafc59",
     "4038f022083c81ab933cca6199f6cb33",
     "40b8f022083c814690ded8a2af868d58",
@@ -1647,8 +1218,6 @@
     "40b8f022083c81d2b6b7d17df4e81c23",
     "4038f022083c81c9a227f11f5dfa1029",
     "4038f022083c81f9a056fadef2c6641a",
-    "40b8f022083c81abb0d7f06e67af6607",
-    "40b8f022083c8166a286c3e7d8387e52",
     "40b8f022083c81018de9d045750c63cf",
     "40b8f022083c812f9a16e8513140ff61",
     "40b8f022083c815da7ace92459a613c6",
@@ -1691,30 +1260,19 @@
     "4038f022083c815781aeffd54bbafc59",
     "4038f022083c818c8e0cc9d9128dba95",
     "4038f022083c815d9cafd2ef2ceed783",
-    "1d552ffc3982412f8bc04215fc397393",
-    "63a707011be245f4bc0ce1c4c0968c0c",
-    "3fdffc9f4f1143f68b353aebeb273bb2",
-    "74117136db1a419591201a04faefab03",
     "4038f022083c818085cbd9ee93062872",
     "009a07fef6c54471a2fa2a8d22009c5c",
     "0cff834551e0493d9aadc289902c7d9c",
-    "e3d3972c0ba64a6e8c455c0c7d713549",
-    "40b8f022083c8183a029ef3d4bd8b92e",
     "40b8f022083c81d18cfdd39ae2089c9c",
     "1688f022083c80b69517ee999072f11a",
     "40b8f022083c8168be5cde6793dfce54",
     "40b8f022083c81d5a279c86cead35d06",
     "6b4e076b347b4e31a50148c0ac98f37a",
     "40b8f022083c8199ad6dce3f75da0bc9",
-    "1688f022083c809b8cedd86c37cc174f",
     "4038f022083c8131becdc98a5d43f3dd",
     "4038f022083c8106b61ac630a92beb7d",
-    "40b8f022083c8123a0a7d92762c1e90e",
-    "40b8f022083c81abb0d7f06e67af6607",
     "40b8f022083c814690ded8a2af868d58",
     "4038f022083c8159a802f55b200deeb1",
-    "3518f022083c8009ba0ceca7a45f1ae0",
-    "1448f022083c8044886cfc83a7120b0a",
     "4038f022083c81c9a227f11f5dfa1029",
     "40b8f022083c81ab8a9fc6147d4220dc",
     "40b8f022083c81d2b6b7d17df4e81c23",
@@ -1726,7 +1284,6 @@
     "40b8f022083c819cbccdcd11def13905",
     "40b8f022083c815da7ace92459a613c6",
     "40b8f022083c81808f4afbdee0c92ed3",
-    "b30c71b9be8e4be08e5b80f4b73c7705",
     "40b8f022083c81e395f3e21fe9db355d",
     "40b8f022083c81daa1a0f783a628884b"
    ],
@@ -1753,10 +1310,6 @@
     "2c38f022083c80bc8d3cdae9a01382e6",
     "4038f022083c8132b655ed8de12af58b",
     "4038f022083c81e6a2adc0c95aa35eda",
-    "5c976dd32bc0479482f6ab0c6c738005",
-    "dbf4d32d91e94753b6283dd6db02ab2b",
-    "772257571a524cb99a05eb7abb0e0a39",
-    "3fdffc9f4f1143f68b353aebeb273bb2",
     "4038f022083c8131becdc98a5d43f3dd",
     "4038f022083c81f19ad9d866db99d2bc",
     "4038f022083c81ba9768f25892925d70",
@@ -1764,20 +1317,15 @@
     "4038f022083c814286f6d2847d2cd706",
     "4038f022083c81c1bb0ddb05b15f0516",
     "4038f022083c8132870fd5644618d779",
-    "e3d3972c0ba64a6e8c455c0c7d713549",
     "6b4e076b347b4e31a50148c0ac98f37a",
     "0cff834551e0493d9aadc289902c7d9c",
     "d3501bb2ec4045a6a41da1bd32a6debe",
     "40b8f022083c81548ec3c1a101c1ea96",
-    "40b8f022083c817ea78fc6287b43196a",
     "2938f022083c80c0bcf6f83ff7ebab1e",
     "40b8f022083c814690ded8a2af868d58",
-    "4038f022083c81a6803cec2e8b7a0a8f",
-    "40b8f022083c81d0907afcd081a45fa7",
     "40b8f022083c81ba8c49f3717bf11baa",
     "009a07fef6c54471a2fa2a8d22009c5c",
     "12d8f022083c8047a12fdd4fd0e72dde",
-    "74117136db1a419591201a04faefab03",
     "40b8f022083c812f9a16e8513140ff61",
     "4038f022083c81f9a056fadef2c6641a",
     "40b8f022083c81b08df4fcb55c9f3be8",
@@ -1808,16 +1356,10 @@
     "4038f022083c81e6a2adc0c95aa35eda",
     "4038f022083c81459069f73257199ab5",
     "4038f022083c8159a802f55b200deeb1",
-    "3518f022083c8009ba0ceca7a45f1ae0",
     "4038f022083c816eb3f7cf99088fe3b6",
-    "c84c8b0f0fd74e5f82e12c2313b29438",
-    "80abf2a57f494da28744e9b992a02d60",
-    "1d552ffc3982412f8bc04215fc397393",
     "2938f022083c809da0e2d19d5a48a4a2",
-    "e3d3972c0ba64a6e8c455c0c7d713549",
     "4038f022083c815781aeffd54bbafc59",
     "4038f022083c81fcb497e468bd286f47",
-    "1448f022083c8044886cfc83a7120b0a",
     "6b4e076b347b4e31a50148c0ac98f37a",
     "5dcc4f8a8cf04917a44825b779c4cedf",
     "4038f022083c8131becdc98a5d43f3dd",
@@ -1826,7 +1368,6 @@
     "40b8f022083c813b9c1ad47f43af1c3c",
     "40b8f022083c81fda889cbdf00d8be1f",
     "40b8f022083c818494dcede04a10dd09",
-    "2fc8f022083c8004b515f1a4e3ecd6eb",
     "40b8f022083c819cbccdcd11def13905",
     "0cff834551e0493d9aadc289902c7d9c",
     "4038f022083c81bead96cedad1b4a0be",
@@ -1836,14 +1377,9 @@
     "4038f022083c8168b005ee81637a068c",
     "2bd8f022083c807a86c2c9111cb157b0",
     "40b8f022083c81bea5bdec858ebab0d5",
-    "b30c71b9be8e4be08e5b80f4b73c7705",
     "08d6c1e61d664a9caedaaf90ebc1b985",
-    "74117136db1a419591201a04faefab03",
-    "40b8f022083c819fa665f55d9b3383ac",
     "4038f022083c81f9a056fadef2c6641a",
-    "40b8f022083c81debfadee50400d063e",
-    "40b8f022083c8171a2d7c906763b765f",
-    "40b8f022083c8166a286c3e7d8387e52"
+    "40b8f022083c8171a2d7c906763b765f"
    ],
    "interests": [
     "4258f022083c814aab65e3254c3acf92"
@@ -1870,9 +1406,7 @@
     "4048f022083c810db38ff7605a1f794a",
     "4038f022083c816eb3f7cf99088fe3b6",
     "4038f022083c81c989ddf4081df6500e",
-    "74117136db1a419591201a04faefab03",
     "9ff7f497ae3b40dca64c9a8b8bdde978",
-    "c84c8b0f0fd74e5f82e12c2313b29438",
     "40b8f022083c814690ded8a2af868d58",
     "4038f022083c81ba9768f25892925d70",
     "4038f022083c8132b655ed8de12af58b",
@@ -1918,7 +1452,6 @@
    "location": "Pasadena, CA",
    "skills": [
     "4038f022083c8159a802f55b200deeb1",
-    "3fdffc9f4f1143f68b353aebeb273bb2",
     "4038f022083c8106b61ac630a92beb7d",
     "4038f022083c815d9cafd2ef2ceed783",
     "4038f022083c816eb3f7cf99088fe3b6",
@@ -1931,11 +1464,8 @@
     "4038f022083c81459069f73257199ab5",
     "40b8f022083c818494dcede04a10dd09",
     "08d6c1e61d664a9caedaaf90ebc1b985",
-    "3518f022083c8009ba0ceca7a45f1ae0",
-    "74117136db1a419591201a04faefab03",
     "4038f022083c811e9ebcecf821d4c61b",
     "40b8f022083c81378583e1b2e6578e63",
-    "63a707011be245f4bc0ce1c4c0968c0c",
     "40b8f022083c816bb4fbf30e033cdcd5",
     "2bd8f022083c807a86c2c9111cb157b0",
     "4038f022083c8132b655ed8de12af58b",
@@ -1965,12 +1495,10 @@
     "4038f022083c81f9a056fadef2c6641a",
     "4038f022083c818085cbd9ee93062872",
     "4038f022083c816eb3f7cf99088fe3b6",
-    "74117136db1a419591201a04faefab03",
     "4038f022083c81e38b7be114e560096b",
     "08d6c1e61d664a9caedaaf90ebc1b985",
     "4038f022083c81ba9768f25892925d70",
     "9ff7f497ae3b40dca64c9a8b8bdde978",
-    "40b8f022083c818f8f42c926d0eb2b1b",
     "40b8f022083c812f9a16e8513140ff61",
     "40b8f022083c81b08df4fcb55c9f3be8"
    ],
