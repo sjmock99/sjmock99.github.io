@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 09:13 UTC",
+ "updated": "2026-12-05 09:44 UTC",
  "source": "notion",
  "skills": [
   {
@@ -1180,7 +1180,7 @@
    "interests": [
     "4258f022083c814aab65e3254c3acf92"
    ],
-   "details": "<ul><li>Responsible Engineer for drive software and bring-up of a synchronized dual-motor axis on the company&#x27;s largest part positioner (12,000 lb), enabling delivery of customer contracts</li><li>Led integration of a dual-axis positioner into an existing manufacturing cell with 6-DoF KUKA robots, validating safety, calibration and kinematics through system-level testing</li><li>Developed a real-time Linux C++ driver for Bosch VFDs over EtherCAT with FSoE safety using Acontis</li><li>Reduced EtherCAT cycle drift and added graceful frame-loss handling in the real-time Linux / Acontis stack, stabilizing motion control</li><li>Built a Beckhoff-based HIL motor testbench with configurable sim/real hardware, de-risking software development and validating hardware before full system delivery</li><li>Commissioned and tuned Bosch and SEW servo drives, and integrated Bosch and Beckhoff drives into EtherCAT motion systems using TwinCAT and Bosch drive software</li><li>Built an OptiTrack-based regression test framework to characterize robot path accuracy and motion control performance over time</li></ul>",
+   "details": "<ul><li>Responsible Engineer for drive software and bring-up of a synchronized dual-motor axis on the company&#x27;s largest part positioner (12,000 lb), enabling delivery of multimillion-dollar customer contracts</li><li>Led integration of a positioner into a 6-DoF KUKA robot cell, validating safety, calibration and kinematics</li><li>Developed a real-time Linux C++ driver for Bosch IndraDrive servo drives over EtherCAT with FSoE safety using Acontis, reducing cycle drift and adding frame-loss handling to stabilize motion control</li><li>Built a Beckhoff HIL motor testbench (sim/real hardware), de-risking software before full system delivery</li><li>Commissioned and tuned servo motors and drives (Bosch, SEW, Beckhoff) over EtherCAT using TwinCAT</li><li>Built an OptiTrack regression test framework to characterize and evaluate robot path accuracy over time</li></ul>",
    "logo": {
     "sm": "assets/img/logos/3d8fd2b0d321.svg",
     "lg": "assets/img/logos/3d8fd2b0d321.svg"
@@ -1188,13 +1188,13 @@
   },
   {
    "id": "4088f022083c81ff82f1e6cdc3aca8ac",
-   "name": "Motivo Engineering · Stratin Engineering — Robotics Engineering Consultant",
-   "blurb": "Systems engineering and R&D consulting for robotic products.",
-   "organization": "Motivo Engineering · Stratin Engineering",
-   "start": "2025-09-01",
+   "name": "Motivo Engineering — Systems Engineer Consultant",
+   "blurb": "Systems engineering for aerospace, automotive and consumer robotics clients.",
+   "organization": "Motivo Engineering",
+   "start": "2025-10-01",
    "end": "2026-04-01",
    "kind": "work",
-   "role": "Robotics Engineering Consultant",
+   "role": "Systems Engineer Consultant",
    "location": "Los Angeles, CA",
    "skills": [
     "2c38f022083c80bc8d3cdae9a01382e6",
@@ -1230,7 +1230,7 @@
     "4258f022083c811387c3e2a25c36390a",
     "4258f022083c81fc8d0fe7b832ab34c7"
    ],
-   "details": "<ul><li>Designed the system state machine and ICDs for an IoT robotic platform, defining interfaces across 3 stakeholder software stacks</li><li>Elicited system requirements for aerospace, automotive and consumer robotics clients, incorporating standards such as DO-160 and NFPA 70 to ensure traceability</li><li>Led integration and bring-up of robotic prototypes spanning perception, audio and lighting for client demos</li><li>Led delivery of a HIL testbench and thermal test systems, enabling early software development and qualifying the robot for 8+ hours of outdoor operation</li><li>Developed CAN-bus drivers for 7 microcontroller nodes, enabling LED animations controlled over WebSockets</li><li>Trained 40 engineers in V&amp;V and extensible test design, shifting team culture toward requirements-driven verification practices</li><li>Assembled and maintained animatronic robot systems</li></ul>",
+   "details": "<ul><li>Designed system state machine and ICDs for an IoT robotic platform spanning 3 stakeholder software stacks</li><li>Elicited user stories and system requirements for aerospace, automotive and consumer robotics clients, incorporating standards such as DO-160 and NFPA 70 to ensure traceability</li><li>Integrated and brought up robotic prototypes spanning perception, audio and lighting for client demos</li><li>Led delivery of a HIL testbench and thermal test systems, enabling early software development and qualifying the robot for 8+ hours of outdoor operation</li><li>Developed CAN-bus drivers for 7 microcontroller nodes, enabling WebSocket-controlled LED animations</li><li>Trained 40 engineers in V&amp;V and extensible test design, shifting culture toward requirements-driven testing</li></ul>",
    "logo": {
     "sm": "assets/img/logos/9f65e16daddc.svg",
     "lg": "assets/img/logos/9f65e16daddc.svg"
@@ -1239,7 +1239,7 @@
   {
    "id": "4088f022083c81adba05e6e8ba1d20a4",
    "name": "UCLA Biomechatronics Lab — R&D Engineer II",
-   "blurb": "Research and development for tactile-driven robots used in human-robot systems.",
+   "blurb": "Research and development for tactile-driven robots used in human-in-the-loop systems.",
    "organization": "UCLA Biomechatronics Lab",
    "start": "2024-09-01",
    "end": "2025-09-01",
@@ -1290,7 +1290,7 @@
    "interests": [
     "4258f022083c816b88dfdaf6e92452b8"
    ],
-   "details": "<ul><li>Responsible engineer for system delivery of teleoperated HIL (human in the loop) bimanual robotic system with tactile sensors and neural haptics used for human-robot shared embodiment research</li><li>Responsible engineer for system delivery of portable teleoperated HIL robotic system with gripper, tactile sensors, and neural haptics, presented at UN AI for Good 2025 conference to demonstrate robotics with touch</li><li>Managed program execution of UCLA robotic system and portable demo, leading team of 8 and 6 respectively, while coordinating multi-institutional collaboration between four universities</li><li>Released complete robotic system including hardware, software, requirements, interface control documents, GUI, Bill of Materials, and standard operating procedures, ensuring integration across university partners</li><li>Designed and implemented ROS2-based HITL (Hardware-in-the-Loop) unit test framework, creating 200+ test cases to verify system functionality pre-deployment</li><li>Worked with PhD students to implement advanced control algorithms and designed unit test framework to evaluate robot controller design within both simulation and hardware</li><li>Developed robot hardware, including grippers, cable management solutions, and electronics</li><li>Designed and implemented ROS2 software drivers including robot arms, grippers, motors, and tactile sensors</li><li>Designed and implemented algorithms for hand mapping and stimulation using tactile sensors, neural haptics, and hand tracking devices to enhance shared autonomy experience</li><li>Designed, managed, and trained students in proper hardware (PDM) and software (Git) release management systems, enabling effective multi-institute collaboration</li></ul>",
+   "details": "<ul><li>Responsible engineer for two teleoperated robotic systems with tactile sensors and neural haptics: a bimanual system for shared-embodiment research and a portable demo presented at UN AI for Good 2025</li><li>Managed program execution of UCLA robotic system and portable demo, leading teams of 8 and 6 respectively, while coordinating multi-institutional collaboration between four universities</li><li>Released complete robotic system including hardware, software, requirements, ICDs, GUI, BOM, and SOPs</li><li>Designed and implemented ROS2-based HITL test framework (200+ test cases) to verify system functionality pre-deployment and evaluate robot controllers in simulation and hardware</li><li>Developed robot hardware (grippers, hands, cable management, electronics) and ROS2 drivers including end effectors, motors, and tactile sensors</li><li>Designed and implemented hand mapping and stimulation algorithms using tactile sensors, neural haptics, and hand tracking to enhance shared autonomy</li></ul>",
    "logo": {
     "sm": "assets/img/logos/d260b14e58cf-sm.webp",
     "lg": "assets/img/logos/d260b14e58cf-lg.webp"
@@ -1298,13 +1298,13 @@
   },
   {
    "id": "4088f022083c81faaac0ddcf4dc53532",
-   "name": "Miso Robotics — Test Engineer",
+   "name": "Miso Robotics — Software Test Engineer",
    "blurb": "Systems engineering development and testing for future robotic kitchen solutions.",
    "organization": "Miso Robotics",
    "start": "2024-04-01",
    "end": "2024-09-01",
    "kind": "work",
-   "role": "Test Engineer",
+   "role": "Software Test Engineer",
    "location": "Pasadena, CA",
    "skills": [
     "2c38f022083c80bc8d3cdae9a01382e6",
@@ -1334,7 +1334,7 @@
    "interests": [
     "4258f022083c811387c3e2a25c36390a"
    ],
-   "details": "<ul><li>Designed and developed two HITL test fixtures for root cause analysis and durability testing of a robotic gripper and 6DoF robotic arm, leveraging ROS1, rosserial, and embedded systems</li><li>Conducted testing and contributed to the design of robotic arm peripherals, focusing on field reliability and food safety compliance</li><li>Designed end-to-end test framework connecting hardware to cloud, automating DUT traceability, JIRA Xray issue reporting, and structured data aggregation in Amazon Athena</li></ul>",
+   "details": "<ul><li>Built two HITL test fixtures for a robotic gripper and 6DoF arm (ROS1, rosserial, embedded), used to root-cause field failures, run cycle and regression tests, and validate requirements</li><li>Tested and helped design robotic arm peripherals, focusing on field reliability and food safety compliance</li><li>Designed end-to-end test framework connecting hardware to cloud, automating DUT traceability, JIRA Xray issue reporting, and structured data aggregation in Amazon Athena</li></ul>",
    "logo": {
     "sm": "assets/img/logos/027d39dcfc4f-sm.webp",
     "lg": "assets/img/logos/027d39dcfc4f-lg.webp"
@@ -1342,13 +1342,13 @@
   },
   {
    "id": "4088f022083c81b6bba8f56c5f519b70",
-   "name": "NASA Jet Propulsion Laboratory — Robotics Mechanical Engineer",
+   "name": "NASA Jet Propulsion Laboratory — Robotics Mechanical Engineer II",
    "blurb": "Extreme Environment Robotics Group (347C), supporting Mars Sample Return (MSR) Capture Contain Return System (CCRS).",
    "organization": "NASA Jet Propulsion Laboratory",
    "start": "2023-02-01",
    "end": "2024-04-01",
    "kind": "work",
-   "role": "Robotics Mechanical Engineer",
+   "role": "Robotics Mechanical Engineer II",
    "location": "Pasadena, CA",
    "skills": [
     "4038f022083c8132b655ed8de12af58b",
@@ -1384,7 +1384,7 @@
    "interests": [
     "4258f022083c814aab65e3254c3acf92"
    ],
-   "details": "<ul><li><b>Cognizant V&amp;V Engineer</b>, 2nd gen MSR Prototype End Effector Testbed <ul><li>Oversaw and conducted verification and validation (V&amp;V) to deliver testbed system</li><li>Ensured functional testbed operations by developing and conducting 8 detailed procedures</li><li>Designed and assembled laser nest assembly to characterize testbed stiffness using 7 single-axis lasers</li><li>Created MATLAB script for stiffness characterization using coordinate frame transformations and inverse kinematics to track deformation in 6DoF</li></ul></li><li><b>Mechanical Support Engineer</b>, 3rd gen MSR End Effector TVAC Testbed <ul><li>Conducted bearing and bolt hand-calculations for component sizing using JPL flight design principles</li><li>Contributed to testbed heat loss calculations and design of a redundant heating system with thermal controllers, heaters, and thermocouples for temperature-critical components</li></ul></li><li><b>Software Development Support Engineer</b>, 4th gen MSR End Effector TVAC Testbed <ul><li>Verified redundant heating system concept of operations by assembling and testing thermal system benchtop prototype for 15 different fault scenarios</li><li>Wrote Python drivers for asynchronous interfacing with 16 thermal controllers and 3 power supplies using Async IO Modbus TCP, VISA TCP/IP, and USB</li><li>Designed and tested ROS2 software architecture for thermal controller and power supply telemetry logging and service calls for operator interfacing</li><li>Deployed testbed and conducted MATLAB data analysis of testbed fault protection response time</li></ul></li></ul>",
+   "details": "<ul><li><b>Cognizant V&amp;V Engineer</b>, 2nd gen MSR Prototype End Effector Testbed<ul><li>Oversaw and conducted verification and validation (V&amp;V) to deliver testbed system</li><li>Designed laser nest (7 single-axis lasers) and MATLAB inverse kinematics script for non-contact 6DoF stiffness characterization from micron-level measurements</li></ul></li><li><b>Mechanical Support Engineer</b>, 3rd gen MSR End Effector TVAC Testbed<ul><li>Conducted bearing and bolt calculations for component sizing using JPL flight factors of safety</li><li>Contributed to heat transfer analysis and design of a triple redundant thermal survival system for critical flight hardware</li></ul></li><li><b>Software Development Support Engineer</b>, 4th gen MSR End Effector TVAC Testbed<ul><li>Verified redundant heating system ConOps by building and testing a benchtop prototype across 15 fault scenarios</li><li>Wrote async ROS2 drivers (Modbus TCP, VISA, USB) for 16 thermal controllers and 3 power supplies, with telemetry logging and operator service calls</li></ul></li></ul>",
    "logo": {
     "sm": "assets/img/logos/330bdfff2896-sm.webp",
     "lg": "assets/img/logos/330bdfff2896-lg.webp"
@@ -1393,7 +1393,7 @@
   {
    "id": "4088f022083c813e97fae0601fa65499",
    "name": "iRobot — Mechanical Engineering Intern",
-   "blurb": "Supported development of future robotic vacuums, docks, and test fixtures.",
+   "blurb": "Supported mechanical development of future robotic vacuums, docks, and test fixtures.",
    "organization": "iRobot",
    "start": "2022-05-01",
    "end": "2022-08-01",
@@ -1475,7 +1475,7 @@
    "interests": [
     "4258f022083c814aab65e3254c3acf92"
    ],
-   "details": "<ul><li>Conceptualized, procured, and assembled automated testbed ($100K) to characterize and evaluate misalignment error for MSR robotic arm end effector in 6 degrees of freedom (DOF)</li><li>Designed second iteration testbed ($500K) to undergo thermal vacuum requirements (-70C, high vacuum) and higher load/stroke operations</li><li>Created MATLAB simulation for inverse/forward kinematics for MSR Robotic Arm testbed operations</li><li>Wrote code to minimize MSR Robotic Arm link length and joint torques, perform basic path planning and clearance/tolerance checking</li><li>Designed custom tools to mount, cut, extract Mars samples from tubes when returned to Earth</li><li>Co-authored IEEE Aerospace <a href=\"https://ieeexplore.ieee.org/document/9438243\" target=\"_blank\" rel=\"noopener\">paper</a> on decontamination process for MSRH</li></ul>",
+   "details": "<ul><li>Designed, procured, and assembled automated 1st gen testbed ($100K) to characterize and evaluate misalignment error for MSR robotic arm end effector in 6 degrees of freedom (DOF)</li><li>Conceptualized and performed systems engineering for 2nd gen TVAC testbed ($500K, -70°C, 10⁻⁶ Torr), establishing the architecture adopted for MSR end effector thermal-vacuum testing</li><li>Created MATLAB kinematics simulation of MSR robotic arm for path planning and clearance checks</li><li>Optimized MSR robotic arm link lengths by minimizing joint torques for a given workspace</li><li>Designed custom tools to mount, cut, and extract Mars samples from tubes when returned to Earth</li><li>Co-authored IEEE Aerospace <a href=\"https://ieeexplore.ieee.org/document/9438243\" target=\"_blank\" rel=\"noopener\">paper</a> on decontamination process for MSRH</li></ul>",
    "logo": {
     "sm": "assets/img/logos/635f55e6fb25-sm.webp",
     "lg": "assets/img/logos/635f55e6fb25-lg.webp"
